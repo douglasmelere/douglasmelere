@@ -1,37 +1,56 @@
-# Douglas Melere
+<table>
+<tr>
+<td width="69%" align="center" valign="middle"><img src="assets/banner.png" width="100%" alt="Douglas Melere · Desenvolvedor Full Stack e CTO do Grupo Pag"></td>
+<td width="31%" align="center" valign="middle">
+<a href="https://www.credly.com/badges/136efb49-947f-4b7c-9d11-afb31a52a608/public_url"><img src="assets/aws-academy-educator.png" width="140" alt="Selo AWS Academy Educator"></a>
+<br><strong>AWS Academy Educator</strong>
+<br><a href="https://www.credly.com/badges/136efb49-947f-4b7c-9d11-afb31a52a608/public_url">Ver credencial ↗</a>
+</td>
+</tr>
+</table>
 
-**CTO do Grupo Pag · Professor no SENAI Luzerna**
+Sou **CTO do Grupo Pag** e **professor no SENAI Luzerna**. Na PagLuz, desenvolvo o software que acompanha uma assinatura de energia, da primeira proposta à fatura no celular do cliente. Em sala de aula, ensino a modelar sistemas e construir APIs.
 
-Desenvolvo os sistemas que clientes, representantes e equipes do Grupo Pag usam no dia a dia. No SENAI Luzerna, ensino modelagem de sistemas e desenvolvimento de APIs e oriento projetos de alunos.
-
-<a href="https://www.credly.com/badges/136efb49-947f-4b7c-9d11-afb31a52a608/public_url"><img src="https://github.com/douglasmelere/douglasmelere/raw/main/assets/aws-academy-educator.png" width="112" alt="AWS Academy Educator — verificar credencial no Credly"></a>
-
-**AWS Academy Educator** · [Ver credencial no Credly](https://www.credly.com/badges/136efb49-947f-4b7c-9d11-afb31a52a608/public_url)
-
-**Medalha de bronze em Segurança Cibernética** · WorldSkills SC 2026
+🥉 **Bronze em Segurança Cibernética** · WorldSkills SC 2026
 
 ## Produtos em produção
 
-**PagLuz**  
-Desenvolvi a plataforma de energia por assinatura e os aplicativos para clientes e representantes. Pelo celular, o representante fotografa a conta de luz e gera uma proposta. Depois da adesão, o cliente acompanha o consumo, consulta as faturas e paga por Pix.  
-[Site](https://pagluz.com.br/) · [App do cliente](https://play.google.com/store/apps/details?id=br.com.pagluz.app) · [App do representante](https://play.google.com/store/apps/details?id=br.com.pagluz.representante)
+<table>
+<tr>
+<td width="50%" valign="middle"><a href="https://pagluz.com.br/"><img src="assets/shot-apps-pagluz.webp" width="100%" alt="Aplicativo PagLuz com faturas, economia e consumo de energia"></a></td>
+<td width="50%" valign="middle">
+<h3>PagLuz</h3>
+<p><strong>Energia por assinatura</strong></p>
+<p>Desenvolvi a plataforma e os dois aplicativos. O representante fotografa a conta de luz e gera uma proposta. O cliente acompanha a economia e paga a fatura por Pix.</p>
+<p><a href="https://pagluz.com.br/">Site</a> · <a href="https://play.google.com/store/apps/details?id=br.com.pagluz.app">App do cliente</a> · <a href="https://play.google.com/store/apps/details?id=br.com.pagluz.representante">App do representante</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://pagnews.com.br/"><img src="assets/shot-pagnews.webp" width="100%" alt="Página inicial do PagNews"></a>
+<h3>PagNews</h3>
+<p>Respondo pelo desenvolvimento da curadoria de notícias. A IA identifica matérias repetidas e seleciona as mais relevantes para cada assinante.</p>
+<p><a href="https://pagnews.com.br/">Ler no site</a> · <a href="https://play.google.com/store/apps/details?id=br.com.pagluz.news">Google Play</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://galenocrm.com.br/"><img src="assets/shot-galeno.webp" width="100%" alt="Página inicial do Galeno CRM"></a>
+<h3>Galeno CRM</h3>
+<p>Criei e mantenho um CRM para equipes que vendem pelo WhatsApp. Agentes de IA fazem o primeiro atendimento e encaminham a conversa para a equipe.</p>
+<p><a href="https://galenocrm.com.br/">Conhecer o Galeno</a></p>
+</td>
+</tr>
+</table>
 
-**PagNews**  
-Respondo pelo desenvolvimento da plataforma. O sistema reúne notícias de várias fontes, identifica matérias repetidas e usa IA para selecionar as mais relevantes para cada assinante. A seleção chega por e-mail e também fica disponível na web e no aplicativo.  
-[Site](https://pagnews.com.br/) · [Google Play](https://play.google.com/store/apps/details?id=br.com.pagluz.news)
+## Do SENAI para a prática
 
-**Galeno CRM**  
-Criei e mantenho um CRM para equipes que vendem pelo WhatsApp. O sistema reúne as conversas dos números da equipe em uma fila compartilhada. Agentes de IA fazem o primeiro atendimento, consultam a agenda e encaminham a conversa para uma pessoa quando necessário.  
-[Site](https://galenocrm.com.br/)
+**LibraIA** · Oriento o projeto de alunos que traduz Libras para português falado diretamente no navegador.
 
-## Ensino e código aberto
+**[Reserva de Notebooks](https://github.com/douglasmelere/reserva-notebooks)** · Sistema desenvolvido para o SENAI/SC. A equipe reserva equipamentos, consulta o inventário e registra ocorrências.
 
-- **Reserva de Notebooks** — Sistema desenvolvido para o SENAI/SC. A equipe pode reservar equipamentos, consultar o inventário e registrar ocorrências. [Repositório](https://github.com/douglasmelere/reserva-notebooks)
-- **Quiz de Requisitos** — Jogo para trabalhar requisitos de software em sala. As equipes respondem às perguntas e acompanham o placar ao vivo no telão. [Repositório](https://github.com/douglasmelere/quiz-requisitos)
-- **LibraIA** — Projeto de alunos que oriento no SENAI Luzerna. Traduz Libras para português falado diretamente no navegador.
+**[Quiz de Requisitos](https://github.com/douglasmelere/quiz-requisitos)** · Jogo de revisão em equipes, com perguntas sobre requisitos de software e placar ao vivo no telão.
 
 ## Tecnologias
 
-Trabalho com TypeScript e NestJS nas APIs, PostgreSQL e Prisma no acesso a dados, React e Capacitor nas interfaces web e mobile. Uso Redis e BullMQ para tarefas em segundo plano e Docker na implantação.
+<img src="assets/stack.svg" width="100%" alt="TypeScript, JavaScript, Node.js, NestJS, Prisma, PostgreSQL, Redis, React, Vite, Tailwind CSS, Docker, GitHub Actions, Linux e Python">
 
-[LinkedIn](https://www.linkedin.com/in/douglas-melere-22840b2a4/) · [E-mail](mailto:douglasmelere@gmail.com)
+<p><a href="https://www.linkedin.com/in/douglas-melere-22840b2a4/"><img src="assets/btn-linkedin.png" height="36" alt="LinkedIn de Douglas Melere"></a> &nbsp; <a href="mailto:douglasmelere@gmail.com"><img src="assets/btn-email.png" height="36" alt="Enviar e-mail para Douglas"></a></p>
